@@ -76,7 +76,7 @@ class Client {
 		}
 	}
 
-	public function get( $ip, $return = false ) {
+	public function get( $ip, $return = true ) {
 		$url       = $this->api_url . $ip;
 		$useragent = 'keycdn-tools:https://' . $_SERVER['HTTP_HOST'];
 		$curl      = curl_init( $url );
