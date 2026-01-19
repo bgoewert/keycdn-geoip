@@ -1,6 +1,6 @@
 <?php
 /**
- * Geolocation by IP address using KeyCDN's IP Location Finder API.
+ * KeyCDN IP Location API Client.
  * This service is rate limited to 3r/s.
  *
  * @see https://tools.keycdn.com/geo
@@ -8,7 +8,7 @@
  * @author Brennan Goewert
  * @version 1.0.0
  * @license MIT
- * @package BGoewert\KeyCdnIpLocation
+ * @package BGoewert\KeyCDNGeoIP
  */
 
 /*
@@ -35,11 +35,11 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 */
 
-namespace BGoewert\KeyCdnIpLocation;
+namespace BGoewert\KeyCDNGeoIP;
 
 use Exception;
 
-class IpLocationFinder {
+class Client {
 
 	private static $instance = null;
 	private $api_url         = 'https://tools.keycdn.com/geo.json?host=';

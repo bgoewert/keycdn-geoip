@@ -1,30 +1,30 @@
-# KeyCDN IP Location Finder
+# KeyCDN GeoIP
 
-Geolocation by IP address using KeyCDN's IP Location Finder API.
+Geolocation by IP address using KeyCDN's GeoIP API.
 
 **Note:** This service is rate limited to 3 requests per second.
 
 ## Installation
 
 ```bash
-composer require bgoewert/keycdn-ip-location
+composer require bgoewert/keycdn-geoip
 ```
 
 ## Usage
 
 ```php
-use BGoewert\KeyCdnIpLocation\IpLocationFinder;
+use BGoewert\KeyCDNGeoIP\Client;
 
 // Get the singleton instance
-$finder = IpLocationFinder::getInstance();
+$client = Client::getInstance();
 
 // Get geolocation data
-$geo = $finder->get('8.8.8.8', true);
+$geo = $client->get('8.8.8.8', true);
 
 // Or use static helpers
-$country = IpLocationFinder::getCountry('8.8.8.8');
-$city = IpLocationFinder::getCity('8.8.8.8');
-$timezone = IpLocationFinder::getTimezone('8.8.8.8');
+$country = Client::getCountry('8.8.8.8');
+$city = Client::getCity('8.8.8.8');
+$timezone = Client::getTimezone('8.8.8.8');
 ```
 
 ## Available Methods
