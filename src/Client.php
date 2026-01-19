@@ -87,13 +87,13 @@ class Client {
 		if ( curl_errno( $curl ) ) {
 			$err = curl_error( $curl );
 			// $this->log('error', $err);
-			curl_close( $curl );
+			curl_close( $curl ); // Deprecated in PHP 8.5.0; kept for compatibility with older PHP versions
 			if ( $return ) {
 				return new Exception( $err . '; URL: ' . $url . '; UserAgent: ' . $useragent );
 			}
 		}
 
-		curl_close( $curl );
+		curl_close( $curl ); // Deprecated in PHP 8.5.0; kept for compatibility with older PHP versions
 		$data      = json_decode( $response, true );
 		$this->geo = $data['data']['geo'] ?? null;
 		if ( $return ) {
