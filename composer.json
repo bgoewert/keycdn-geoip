@@ -1,0 +1,21 @@
+{
+    "name": "bgoewert/keycdn-ip-location",
+    "description": "Geolocation by IP address using KeyCDN's IP Location Finder API (rate limited to 3r/s)",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["geolocation", "ip", "keycdn", "location"],
+    "authors": [
+        {
+            "name": "Brennan Goewert",
+            "email": "bgoewert@seilerinst.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "BGoewert\\KeyCdnIpLocation\\": "src/"
+        }
+    }
+}
