@@ -1,6 +1,6 @@
 # KeyCDN GeoIP
 
-Geolocation by IP address using KeyCDN's GeoIP API.
+Geolocation using KeyCDN's IP Location API.
 
 **Note:** This service is rate limited to 3 requests per second.
 
@@ -13,13 +13,11 @@ composer require bgoewert/keycdn-geoip
 ## Usage
 
 ```php
-use BGoewert\KeyCDNGeoIP\Client;
-
 // Get the singleton instance
-$client = Client::getInstance();
+$client = BGoewert\KeyCDNGeoIP\Client::getInstance();
 
 // Get geolocation data
-$geo = $client->get('8.8.8.8', true);
+$geo = $client->get('8.8.8.8');
 
 // Or use static helpers
 $country = Client::getCountry('8.8.8.8');
@@ -60,4 +58,4 @@ MIT License - see LICENSE file for details
 
 ## Author
 
-Brennan Goewert <bgoewert@seilerinst.com>
+Brennan Goewert <brennan@goewert.me>
